@@ -1,24 +1,19 @@
 <img width="1200" height="410" alt="Modern Cute Green Aesthetic Twitch Banner" src="https://github.com/user-attachments/assets/1b4b619c-e8f4-4fff-a298-3e3d8c599eb1" />
  
-## About Me
+I'm an aspiring product designer and a freelance artist studying Computer Science & Engineering
+
+I like to constantly keep learning; whether it be coding, desigining, creating easy & useful webapps OR 
+indulging in art, photography, baking during my free time
+
+### Currently Learning About
+
+-  FullStack with JavaScript
+-  Hardware - Advanced IoT (Internet of Things)
+-  Blender
+-  Learning and contributing to open source community. (w/o the ai slop)
+  
+### Let's Connect
  
-- 🎨 &nbsp;I'm naturally visually oriented, I gravitate toward problems that can be *seen* and *solved*, blending creative design with practical problem-solving in everything I create.
-- 🌍 &nbsp;Actively contributing to open source. There's something quite remarkable about collaborating across different backgrounds, time zones, and cultures toward a shared goal.
-- 🧠 &nbsp;Sharpening my DSA and problem-solving skills.
-- ✍️ &nbsp;I post on [DEV Community](https://dev.to/zishs) for my love of building — Over the period I have build multiple projects for hackathons and I write about the ones which turned out to be really useful! 
----
- 
-## Tech Stack
- 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=flat&logo=r&logoColor=white)
- 
----
- 
-## Connect
- 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/zish-s)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ishita-sharmaa-2a3495233/)
+
+I post on [DEV Community](https://dev.to/zishs) for my love of building innovative solutions — Over the period I have build multiple projects for hackathons and I write about the ones which turned out to be really useful! 
