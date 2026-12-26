@@ -3,14 +3,14 @@
 I'm an aspiring product designer and a freelance artist studying Computer Science & Engineering
 
 I like to constantly keep learning; whether it be coding, desigining, creating easy & useful webapps OR 
-indulging in art, photography, baking during my free time
+indulging in extracurriculars like art, baking, photography etc.
 
 ### Currently Learning About
 
 -  FullStack with JavaScript
 -  Hardware - Advanced IoT (Internet of Things)
--  Blender
--  Learning and contributing to open source community. (w/o the ai slop)
+-  Blender & animation
+-  Contributing to open source community. (w/o the ai slop)
   
 ### Let's Connect
  
