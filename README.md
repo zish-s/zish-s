@@ -1,6 +1,6 @@
 <img width="1200" height="410" alt="Modern Cute Green Aesthetic Twitch Banner" src="https://github.com/user-attachments/assets/1b4b619c-e8f4-4fff-a298-3e3d8c599eb1" />
  
-I'm an aspiring product designer and a freelance artist studying Computer Science & Engineering
+I'm an aspiring developer & designer studying Computer Science & Engineering
 
 I like to constantly keep learning; whether it be coding, desigining, creating easy & useful webapps OR 
 indulging in extracurriculars like art, baking, photography etc.
