@@ -3,7 +3,7 @@
 I'm an aspiring developer & designer studying Computer Science & Engineering
 
 I like to constantly keep learning; whether it be coding, desigining, creating easy & useful webapps OR 
-indulging in extracurriculars like art, baking, photography etc.
+indulging in hobbies like art, baking, photography etc.
 
 ### Currently Learning About
 
